@@ -2,3 +2,4 @@
 
 - `2025-01-16 18:25:07 +0530` — minor cleanup
 - `2025-01-29 16:33:44 +0530` — organize case study links
+- `2025-01-29 18:48:36 +0530` — polish documentation notes
