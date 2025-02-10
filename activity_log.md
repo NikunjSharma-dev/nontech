@@ -5,3 +5,4 @@
 - `2025-01-29 18:48:36 +0530` — polish documentation notes
 - `2025-02-10 11:45:31 +0530` — update todo checklist
 - `2025-02-10 12:02:33 +0530` — refactor helper logic
+- `2025-02-10 12:48:38 +0530` — update deck index notes
