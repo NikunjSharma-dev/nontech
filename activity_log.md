@@ -14,3 +14,4 @@
 - `2025-02-11 17:51:30 +0530` — organize case study links
 - `2025-02-11 18:41:20 +0530` — update notes
 - `2025-02-11 18:56:23 +0530` — fix edge case
+- `2025-02-11 19:02:16 +0530` — fix off-by-one bug
