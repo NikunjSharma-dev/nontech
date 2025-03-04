@@ -18,3 +18,4 @@
 - `2025-03-04 14:46:51 +0530` — clean up formatting
 - `2025-03-04 16:15:10 +0530` — update deck index notes
 - `2025-03-04 16:21:30 +0530` — polish documentation notes
+- `2025-03-04 17:47:18 +0530` — add benchmark notes
