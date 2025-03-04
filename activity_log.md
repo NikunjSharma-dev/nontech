@@ -16,3 +16,4 @@
 - `2025-02-11 18:56:23 +0530` — fix edge case
 - `2025-02-11 19:02:16 +0530` — fix off-by-one bug
 - `2025-03-04 14:46:51 +0530` — clean up formatting
+- `2025-03-04 16:15:10 +0530` — update deck index notes
