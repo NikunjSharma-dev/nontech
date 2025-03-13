@@ -23,3 +23,4 @@
 - `2025-03-04 19:20:48 +0530` — simplify config handling
 - `2025-03-13 15:43:14 +0530` — update deck index notes
 - `2025-03-13 16:05:01 +0530` — organize case study links
+- `2025-03-13 16:34:47 +0530` — polish documentation notes
