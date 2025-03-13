@@ -27,3 +27,4 @@
 - `2025-03-13 17:23:22 +0530` — minor cleanup
 - `2025-03-13 17:35:09 +0530` — organize case study links
 - `2025-03-13 18:31:37 +0530` — update todo checklist
+- `2025-03-13 19:42:52 +0530` — refactor helper logic
