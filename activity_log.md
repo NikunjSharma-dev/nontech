@@ -21,3 +21,4 @@
 - `2025-03-04 17:47:18 +0530` — add benchmark notes
 - `2025-03-04 19:15:24 +0530` — reorganize module structure
 - `2025-03-04 19:20:48 +0530` — simplify config handling
+- `2025-03-13 15:43:14 +0530` — update deck index notes
