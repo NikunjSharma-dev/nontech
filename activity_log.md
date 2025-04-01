@@ -31,3 +31,4 @@
 - `2025-03-13 20:43:14 +0530` — add benchmark notes
 - `2025-03-15 11:20:16 +0530` — misc updates
 - `2025-03-15 11:55:12 +0530` — fix edge case
+- `2025-04-01 12:37:53 +0530` — update deck index notes
