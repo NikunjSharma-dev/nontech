@@ -32,3 +32,4 @@
 - `2025-03-15 11:20:16 +0530` — misc updates
 - `2025-03-15 11:55:12 +0530` — fix edge case
 - `2025-04-01 12:37:53 +0530` — update deck index notes
+- `2025-04-01 15:04:47 +0530` — reorganize module structure
