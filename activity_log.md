@@ -37,3 +37,4 @@
 - `2025-04-08 13:26:22 +0530` — adjust logging output
 - `2025-04-08 14:02:53 +0530` — update deck index notes
 - `2025-04-08 15:06:36 +0530` — reorganize module structure
+- `2025-04-08 15:56:47 +0530` — tighten validation checks
