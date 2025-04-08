@@ -36,3 +36,4 @@
 - `2025-04-08 12:45:57 +0530` — organize case study links
 - `2025-04-08 13:26:22 +0530` — adjust logging output
 - `2025-04-08 14:02:53 +0530` — update deck index notes
+- `2025-04-08 15:06:36 +0530` — reorganize module structure
