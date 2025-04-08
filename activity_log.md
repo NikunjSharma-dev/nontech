@@ -38,3 +38,4 @@
 - `2025-04-08 14:02:53 +0530` — update deck index notes
 - `2025-04-08 15:06:36 +0530` — reorganize module structure
 - `2025-04-08 15:56:47 +0530` — tighten validation checks
+- `2025-04-08 16:35:36 +0530` — simplify config handling
