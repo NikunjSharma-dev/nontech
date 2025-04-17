@@ -41,3 +41,4 @@
 - `2025-04-08 16:35:36 +0530` — simplify config handling
 - `2025-04-17 13:17:24 +0530` — polish documentation notes
 - `2025-04-17 14:42:52 +0530` — reorganize module structure
+- `2025-04-17 16:37:00 +0530` — minor cleanup
