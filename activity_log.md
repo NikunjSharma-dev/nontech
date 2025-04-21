@@ -42,3 +42,4 @@
 - `2025-04-17 13:17:24 +0530` — polish documentation notes
 - `2025-04-17 14:42:52 +0530` — reorganize module structure
 - `2025-04-17 16:37:00 +0530` — minor cleanup
+- `2025-04-21 13:43:06 +0530` — organize case study links
