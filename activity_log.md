@@ -45,3 +45,4 @@
 - `2025-04-21 13:43:06 +0530` — organize case study links
 - `2025-05-09 12:19:53 +0530` — add benchmark notes
 - `2025-05-09 12:34:51 +0530` — fix edge case
+- `2025-05-09 12:59:09 +0530` — update deck index notes
