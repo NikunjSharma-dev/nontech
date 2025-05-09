@@ -46,3 +46,4 @@
 - `2025-05-09 12:19:53 +0530` — add benchmark notes
 - `2025-05-09 12:34:51 +0530` — fix edge case
 - `2025-05-09 12:59:09 +0530` — update deck index notes
+- `2025-05-09 14:19:02 +0530` — polish documentation notes
