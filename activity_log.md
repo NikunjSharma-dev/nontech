@@ -52,3 +52,4 @@
 - `2025-05-23 12:23:07 +0530` — clean up formatting
 - `2025-05-23 13:52:46 +0530` — improve error messages
 - `2025-05-23 14:54:16 +0530` — adjust logging output
+- `2025-05-23 16:12:12 +0530` — tighten validation checks
