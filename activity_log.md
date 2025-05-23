@@ -49,3 +49,4 @@
 - `2025-05-09 14:19:02 +0530` — polish documentation notes
 - `2025-05-09 15:34:04 +0530` — simplify config handling
 - `2025-05-09 16:37:17 +0530` — refactor helper logic
+- `2025-05-23 12:23:07 +0530` — clean up formatting
