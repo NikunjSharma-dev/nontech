@@ -50,3 +50,4 @@
 - `2025-05-09 15:34:04 +0530` — simplify config handling
 - `2025-05-09 16:37:17 +0530` — refactor helper logic
 - `2025-05-23 12:23:07 +0530` — clean up formatting
+- `2025-05-23 13:52:46 +0530` — improve error messages
