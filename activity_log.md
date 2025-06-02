@@ -57,3 +57,4 @@
 - `2025-06-02 15:18:19 +0530` — organize case study links
 - `2025-06-02 15:32:04 +0530` — adjust logging output
 - `2025-06-02 16:29:27 +0530` — minor cleanup
+- `2025-06-02 17:14:35 +0530` — clean up formatting
