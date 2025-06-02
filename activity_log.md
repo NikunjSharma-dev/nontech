@@ -55,3 +55,4 @@
 - `2025-05-23 16:12:12 +0530` — tighten validation checks
 - `2025-05-31 11:23:25 +0530` — refactor helper logic
 - `2025-06-02 15:18:19 +0530` — organize case study links
+- `2025-06-02 15:32:04 +0530` — adjust logging output
