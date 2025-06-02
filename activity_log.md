@@ -56,3 +56,4 @@
 - `2025-05-31 11:23:25 +0530` — refactor helper logic
 - `2025-06-02 15:18:19 +0530` — organize case study links
 - `2025-06-02 15:32:04 +0530` — adjust logging output
+- `2025-06-02 16:29:27 +0530` — minor cleanup
