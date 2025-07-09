@@ -60,3 +60,4 @@
 - `2025-06-02 17:14:35 +0530` — clean up formatting
 - `2025-06-02 17:36:42 +0530` — simplify config handling
 - `2025-06-02 18:37:16 +0530` — minor cleanup
+- `2025-07-09 13:16:39 +0530` — refactor helper logic
