@@ -67,3 +67,4 @@
 - `2025-07-22 18:31:34 +0530` — add benchmark notes
 - `2025-07-22 18:56:54 +0530` — simplify config handling
 - `2025-07-22 20:05:59 +0530` — organize case study links
+- `2025-07-22 21:15:36 +0530` — improve error messages
