@@ -64,3 +64,4 @@
 - `2025-07-09 13:37:48 +0530` — misc updates
 - `2025-07-09 14:58:36 +0530` — update todo checklist
 - `2025-07-20 18:06:16 +0530` — simplify config handling
+- `2025-07-22 18:31:34 +0530` — add benchmark notes
