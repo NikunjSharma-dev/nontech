@@ -69,3 +69,4 @@
 - `2025-07-22 20:05:59 +0530` — organize case study links
 - `2025-07-22 21:15:36 +0530` — improve error messages
 - `2025-07-22 22:45:36 +0530` — misc updates
+- `2025-07-26 14:35:02 +0530` — fix off-by-one bug
