@@ -76,3 +76,4 @@
 - `2025-07-26 18:22:03 +0530` — organize case study links
 - `2025-07-26 18:56:38 +0530` — reorganize module structure
 - `2025-07-26 19:40:26 +0530` — tighten validation checks
+- `2025-07-26 20:38:17 +0530` — minor cleanup
