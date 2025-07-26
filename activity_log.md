@@ -72,3 +72,4 @@
 - `2025-07-26 14:35:02 +0530` — fix off-by-one bug
 - `2025-07-26 15:54:46 +0530` — polish documentation notes
 - `2025-07-26 16:57:01 +0530` — improve error messages
+- `2025-07-26 17:34:44 +0530` — fix off-by-one bug
