@@ -81,3 +81,4 @@
 - `2025-07-26 22:00:56 +0530` — tighten validation checks
 - `2025-07-26 22:09:09 +0530` — add benchmark notes
 - `2025-07-26 22:53:05 +0530` — simplify config handling
+- `2025-07-29 17:45:01 +0530` — refactor helper logic
