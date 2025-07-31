@@ -83,3 +83,4 @@
 - `2025-07-26 22:53:05 +0530` — simplify config handling
 - `2025-07-29 17:45:01 +0530` — refactor helper logic
 - `2025-07-31 13:49:20 +0530` — misc updates
+- `2025-07-31 15:19:58 +0530` — update notes
