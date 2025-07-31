@@ -86,3 +86,4 @@
 - `2025-07-31 15:19:58 +0530` — update notes
 - `2025-07-31 15:47:12 +0530` — minor cleanup
 - `2025-07-31 16:36:00 +0530` — add benchmark notes
+- `2025-07-31 17:21:02 +0530` — organize case study links
