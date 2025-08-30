@@ -91,3 +91,4 @@
 - `2025-08-28 13:28:46 +0530` — fix off-by-one bug
 - `2025-08-30 13:56:27 +0530` — organize case study links
 - `2025-08-30 14:52:36 +0530` — update notes
+- `2025-08-30 16:45:11 +0530` — simplify config handling
