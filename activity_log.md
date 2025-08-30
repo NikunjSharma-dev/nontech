@@ -92,3 +92,4 @@
 - `2025-08-30 13:56:27 +0530` — organize case study links
 - `2025-08-30 14:52:36 +0530` — update notes
 - `2025-08-30 16:45:11 +0530` — simplify config handling
+- `2025-08-30 16:58:07 +0530` — adjust logging output
