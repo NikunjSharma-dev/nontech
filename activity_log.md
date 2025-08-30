@@ -95,3 +95,4 @@
 - `2025-08-30 16:58:07 +0530` — adjust logging output
 - `2025-08-30 17:05:31 +0530` — polish documentation notes
 - `2025-08-30 18:08:15 +0530` — reorganize module structure
+- `2025-08-30 19:23:08 +0530` — organize case study links
