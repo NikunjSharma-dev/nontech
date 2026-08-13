@@ -101,3 +101,4 @@
 - `2026-08-13 10:54:47 +0530` — refactor helper logic
 - `2026-08-13 12:22:19 +0530` — update deck index notes
 - `2026-08-13 12:51:01 +0530` — fix edge case
+- `2026-08-13 14:09:26 +0530` — organize case study links
