@@ -99,3 +99,4 @@
 - `2025-08-30 23:33:55 +0530` — polish documentation notes
 - `2026-08-13 09:45:09 +0530` — tighten validation checks
 - `2026-08-13 10:54:47 +0530` — refactor helper logic
+- `2026-08-13 12:22:19 +0530` — update deck index notes
