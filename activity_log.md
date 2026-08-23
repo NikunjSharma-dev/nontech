@@ -102,3 +102,4 @@
 - `2026-08-13 12:22:19 +0530` — update deck index notes
 - `2026-08-13 12:51:01 +0530` — fix edge case
 - `2026-08-13 14:09:26 +0530` — organize case study links
+- `2026-08-23 19:12:24 +0530` — tighten validation checks
